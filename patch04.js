@@ -32,4 +32,3 @@ async function purgeEntry04(key){
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.restore04)restoreEntry04(b.dataset.restore04);if(b.dataset.purge04)purgeEntry04(b.dataset.purge04)});
 const analyticsBefore04=renderAnalytics;
 renderAnalytics=function(){analyticsBefore04();categoryControls04();$('#content').insertAdjacentHTML('beforeend',deletedEntries04())};
-

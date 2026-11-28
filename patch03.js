@@ -54,4 +54,3 @@ $('#settings').onclick=()=>{
   if(typeof expandedGoals!=='undefined')expandedGoals.clear();$('#modal').close();notify('Сброс обработан. Проверьте результат.');
  };
 };
-
